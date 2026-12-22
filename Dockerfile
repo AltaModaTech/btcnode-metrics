@@ -15,7 +15,7 @@ RUN cargo install --path . --root /usr/local
 
 #####
 # Final base
-FROM debian:bookworm-slim
+FROM debian:13.8-slim
 
 # copy the build target
 COPY --from=build /usr/local/bin/btcnode-metrics /usr/local/bin/btcnode-metrics
